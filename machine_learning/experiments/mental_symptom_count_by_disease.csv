@@ -1,0 +1,23 @@
+Disease,count,mean,median,min,max
+Depression,382,5.473821989528796,5.0,0,10
+Generalized Anxiety Disorder (GAD),385,5.418181818181818,5.0,0,9
+Social Anxiety Disorder,385,4.838961038961039,5.0,0,9
+Persistent Depressive Disorder,383,4.736292428198434,5.0,0,9
+Anxiety,381,3.58005249343832,4.0,1,7
+Major Depressive Disorder,392,3.4260204081632653,3.0,0,7
+Bipolar Disorder,388,1.5824742268041236,2.0,0,5
+Separation Anxiety Disorder,389,0.9383033419023136,1.0,0,6
+Post-Traumatic Stress Disorder (PTSD),384,0.9322916666666666,1.0,0,5
+No illness,121,0.6033057851239669,0.0,0,4
+Insomnia,388,0.3917525773195876,0.0,0,5
+Dissociative Amnesia,391,0.3273657289002558,0.0,0,5
+Schizophrenia,384,0.3203125,0.0,0,4
+Borderline Personality Disorder,386,0.31088082901554404,0.0,0,4
+Adjustment Disorder,375,0.30666666666666664,0.0,0,8
+Panic Disorder,385,0.2883116883116883,0.0,0,4
+Dissociative Identity Disorder,384,0.2838541666666667,0.0,0,6
+ADHD (Attention Deficit Hyperactivity Disorder),390,0.27692307692307694,0.0,0,7
+Autism Spectrum Disorder,388,0.2757731958762887,0.0,0,6
+Obsessive-Compulsive Disorder (OCD),389,0.2622107969151671,0.0,0,5
+Eating Disorder,386,0.24611398963730569,0.0,0,5
+Substance Use Disorder,383,0.23759791122715404,0.0,0,4

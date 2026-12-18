@@ -1,0 +1,5 @@
+version,mean_absolute_difference,max_increase,max_decrease,mean_difference
+V1_actual,9.322751322751323,30.0,-30.0,0.0
+V2_prioridad_diabetes,6.336788683727459,20.0,-20.0,0.0
+V3_prioridad_alta,3.129316488500162,10.0,-10.0,1.9641392976415685e-16
+V4_solo_diabetes,0.0,0.0,0.0,0.0

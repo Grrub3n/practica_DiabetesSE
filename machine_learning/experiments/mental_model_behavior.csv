@@ -1,0 +1,6 @@
+model,baseline_score,mean_single_score,max_single_score,max_symptom,single_above_50,single_above_70
+Logistic_regression,1.0505171747201714,7.761241148005578,70.77746193214878,fear_of_being_alone,1,1
+Logistic_regularized,6.9995583204395615,17.745745918175484,62.56633580136673,fear_of_being_alone,1,0
+Random_forest,8.346198124295093,21.591415589767696,73.32946933109038,fear_of_being_alone,2,1
+Random_forest_regularized,29.937124696986466,36.68168602497314,60.97890042830309,irritability,3,0
+Hist_gradient_boosting,1.320219259407245,8.503651269158356,74.60687580129064,fear_of_being_alone,1,1

@@ -1,0 +1,10 @@
+INICIAR PRIMERA VEZ
+1. npm.cmd install express mysql2 dotenv
+2. py -m venv .venv
+3. Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned
+4. .\.venv\Scripts\Activate.ps1
+5. pip install -r requirements.txt
+6. Copy-Item .env.example .env
+7. Iniciar la base de datos en trabajito/database/schema.sql
+
+

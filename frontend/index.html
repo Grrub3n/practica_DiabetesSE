@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Diabetes Risk Assessment</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <a class="brand" href="index.html">
+            <span class="brand-icon">+</span>
+            Diabetes Risk Assessment
+        </a>
+
+        <nav>
+            <a href="index.html" class="active">Inicio</a>
+            <a href="evaluacion.html">Nueva evaluación</a>
+            <a href="historial.html">Historial</a>
+        </nav>
+
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+
+            <span class="tag">
+                Proyecto de Salud Electrónica · Rubén García
+            </span>
+
+            <h1>Evaluación integral de factores asociados a la diabetes</h1>
+
+            <p>
+                Sistema híbrido de evaluación que combina información de salud física, hábitos de vida y, de forma opcional, salud mental mediante técnicas de Machine Learning y reglas de puntuación.
+            </p>
+
+            <div class="actions">
+
+                <a href="evaluacion.html" class="btn btn-primary">
+                    Iniciar evaluación
+                </a>
+
+                <a href="historial.html" class="btn btn-secondary">
+                    Consultar historial
+                </a>
+
+            </div>
+
+        </section>
+
+        <section>
+
+            <h2>¿Cómo funciona el sistema?</h2>
+
+            <p>
+                El sistema está formado por tres subsistemas independientes. Los siguientes pesos corresponden a la modalidad completa.
+            </p>
+
+            <div class="cards">
+
+                <article class="card">
+
+                    <span class="weight">80%</span>
+
+                    <h3>Salud física y diabetes</h3>
+
+                    <p>
+                        Evaluación de factores asociados a la diabetes mediante un modelo HistGradientBoosting.
+                    </p>
+
+                    <span class="detail">21 variables</span>
+
+                </article>
+
+                <article class="card">
+
+                    <span class="weight">15%</span>
+
+                    <h3>Estilo de vida</h3>
+
+                    <p>
+                        Análisis del sueño, actividad física y estrés mediante reglas de puntuación y agrupación de perfiles mediante K-Means.
+                    </p>
+
+                    <span class="detail">5 variables</span>
+
+                </article>
+
+                <article class="card">
+
+                    <span class="weight">5%</span>
+
+                    <h3>Salud mental</h3>
+
+                    <p>
+                        Evaluación de síntomas asociados a ansiedad y depresión mediante un modelo HistGradientBoosting.
+                    </p>
+
+                    <span class="detail">30 variables · Opcional</span>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="information">
+
+            <h2>Modalidades de evaluación</h2>
+
+            <div class="cards">
+
+                <article class="card">
+
+                    <h3>Evaluación básica</h3>
+
+                    <p>
+                        Incluye los subsistemas de salud física y estilo de vida, sin necesidad de responder al cuestionario de salud mental.
+                    </p>
+
+                    <p>
+                        <strong>26 variables</strong>
+                    </p>
+
+                    <p>
+                        Salud física: 84,21%<br>
+                        Estilo de vida: 15,79%
+                    </p>
+
+                </article>
+
+                <article class="card">
+
+                    <h3>Evaluación completa</h3>
+
+                    <p>
+                        Incluye los tres subsistemas y permite obtener una evaluación más amplia de los factores considerados por el sistema.
+                    </p>
+
+                    <p>
+                        <strong>56 variables</strong>
+                    </p>
+
+                    <p>
+                        Salud física: 80%<br>
+                        Estilo de vida: 15%<br>
+                        Salud mental: 5%
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="information">
+
+        <h2>¿Cómo se calcula el resultado global?</h2>
+
+        <p>
+            Cada uno de los tres subsistemas obtiene una puntuación entre 0 y 100. Estas puntuaciones se combinan teniendo en cuenta el peso de cada subsistema para obtener un resultado.
+        </p>
+
+        <p>
+            Si se decide no realizar el cuestionario de salud mental, los pesos de los otros dos subsistemas se ajustan automáticamente.
+        </p>
+
+        <div class="risk-scale">
+            <div class="risk very-low">Muy bajo</div>
+            <div class="risk low">Bajo</div>
+            <div class="risk medium">Medio</div>
+            <div class="risk high">Alto</div>
+            <div class="risk very-high">Muy alto</div>
+        </div>
+
+        <p>
+            El resultado global se clasifica en cinco niveles.
+            Estos niveles son orientativos.
+        </p>
+
+        <p>
+            También se pueden consultar los resultados de cada subsistema por separado para entender mejor la puntuación final.
+        </p>
+
+    </section>
+
+    </main>
+
+</body>
+
+</html>

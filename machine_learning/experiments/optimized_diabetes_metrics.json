@@ -1,0 +1,57 @@
+{
+    "Random_forest": {
+        "best_parameters": {
+            "n_estimators": 150,
+            "min_samples_split": 2,
+            "min_samples_leaf": 5,
+            "max_features": "sqrt",
+            "max_depth": 12
+        },
+        "cv_roc_auc": 0.8215863021728284,
+        "roc_auc": 0.8236946891554536,
+        "average_precision": 0.4576485458816217,
+        "brier_score": 0.10634262595868547,
+        "accuracy": 0.8515255439924314,
+        "precision": 0.6262295081967213,
+        "recall": 0.14333958724202628,
+        "f1": 0.2332824427480916,
+        "confusion_matrix": [
+            [
+                42057,
+                684
+            ],
+            [
+                6849,
+                1146
+            ]
+        ]
+    },
+    "Hist_gradient_boosting": {
+        "best_parameters": {
+            "min_samples_leaf": 40,
+            "max_leaf_nodes": 15,
+            "max_iter": 200,
+            "max_depth": null,
+            "learning_rate": 0.05,
+            "l2_regularization": 1
+        },
+        "cv_roc_auc": 0.824862911799224,
+        "roc_auc": 0.8262214081503381,
+        "average_precision": 0.46401315930863984,
+        "brier_score": 0.10559251719993855,
+        "accuracy": 0.8526095868811101,
+        "precision": 0.5950717175432144,
+        "recall": 0.20237648530331456,
+        "f1": 0.30203472092589134,
+        "confusion_matrix": [
+            [
+                41640,
+                1101
+            ],
+            [
+                6377,
+                1618
+            ]
+        ]
+    }
+}

@@ -1,0 +1,81 @@
+{
+    "model": "Hist_gradient_boosting",
+    "test_records": 50736,
+    "probability_metrics": {
+        "roc_auc": 0.8226676630545995,
+        "average_precision": 0.45868746415524014,
+        "brier_score": 0.10620891090454868,
+        "real_prevalence": 0.15758041627246924,
+        "mean_probability": 0.1581974427929762
+    },
+    "threshold_metrics": {
+        "0.5": {
+            "threshold": 0.5,
+            "accuracy": 0.8514664143803217,
+            "precision": 0.5812964930924548,
+            "recall": 0.2052532833020638,
+            "specificity": 0.9723450550993191,
+            "f1": 0.3033832501386578,
+            "confusion_matrix": [
+                [
+                    41559,
+                    1182
+                ],
+                [
+                    6354,
+                    1641
+                ]
+            ]
+        },
+        "0.26": {
+            "threshold": 0.26,
+            "accuracy": 0.8041035950804163,
+            "precision": 0.4157858256801248,
+            "recall": 0.6002501563477173,
+            "specificity": 0.8422357923305491,
+            "f1": 0.49127296923785635,
+            "confusion_matrix": [
+                [
+                    35998,
+                    6743
+                ],
+                [
+                    3196,
+                    4799
+                ]
+            ]
+        },
+        "0.15": {
+            "threshold": 0.15,
+            "accuracy": 0.7102057710501419,
+            "precision": 0.32768187422934647,
+            "recall": 0.7977485928705441,
+            "specificity": 0.6938302800589597,
+            "f1": 0.4645471430132197,
+            "confusion_matrix": [
+                [
+                    29655,
+                    13086
+                ],
+                [
+                    1617,
+                    6378
+                ]
+            ]
+        }
+    },
+    "category_thresholds": [
+        0.020734893105839678,
+        0.05999163569219658,
+        0.14035971395005672,
+        0.28465337115709555
+    ],
+    "category_labels": [
+        "Muy bajo",
+        "Bajo",
+        "Medio",
+        "Alto",
+        "Muy alto"
+    ],
+    "selected_threshold": 0.26
+}

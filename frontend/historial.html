@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Historial de evaluaciones</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <a class="brand" href="index.html">
+            <span class="brand-icon">+</span>
+            Diabetes Risk Assessment
+        </a>
+
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="evaluacion.html">Nueva evaluación</a>
+            <a href="historial.html" class="active">Historial</a>
+        </nav>
+
+    </header>
+
+    <main class="container">
+
+        <span class="tag">Registro de evaluaciones</span>
+
+        <h1>Historial de evaluaciones</h1>
+
+        <p>
+            Consulta las evaluaciones anteriores mediante el código del paciente y acceda a sus resultados individuales, puntuaciones, modalidades y versiones del modelo utilizado.
+        </p>
+
+        <section class="information">
+
+            <form id="history-form" novalidate>
+
+                <div class="form-group">
+
+                    <label for="patient-code">
+                        Código del paciente
+                    </label>
+
+                    <div class="search-group">
+
+                        <input
+                            type="text"
+                            id="patient-code"
+                            placeholder="Ejemplo: PAC-COMPLETA"
+                            maxlength="50"
+                            required
+                        >
+
+                        <button
+                            type="submit"
+                            id="search-btn"
+                            class="btn btn-primary"
+                        >
+                            Buscar historial
+                        </button>
+
+                    </div>
+
+                    <p>
+                        Introduzca el mismo código ficticio utilizado durante la evaluación.
+                    </p>
+
+                </div>
+
+            </form>
+
+            <p id="history-message" role="status"></p>
+
+        </section>
+
+        <div id="history-content" hidden>
+
+            <!-- Resumen del paciente -->
+
+            <section class="information">
+
+                <h2 id="history-patient"></h2>
+
+                <div class="history-stats">
+
+                    <article class="card">
+
+                        <p>Total de evaluaciones</p>
+
+                        <div
+                            class="stat-value"
+                            id="total-evaluations"
+                        ></div>
+
+                    </article>
+
+                    <article class="card">
+
+                        <p>Último índice híbrido</p>
+
+                        <div
+                            class="stat-value"
+                            id="latest-score"
+                        ></div>
+
+                    </article>
+
+                    <article class="card">
+
+                        <p>Último nivel descriptivo</p>
+
+                        <div
+                            class="stat-value"
+                            id="latest-category"
+                        ></div>
+
+                    </article>
+
+                </div>
+
+                <p>
+                    El resumen muestra los datos de la última predicción registrada para este paciente.
+                </p>
+
+            </section>
+
+            <!-- Tabla de evaluaciones -->
+
+            <section class="information">
+
+                <h2>Evaluaciones registradas</h2>
+
+                <p>
+                    Las evaluaciones se muestran desde la más reciente hasta la más antigua.
+                </p>
+
+                <div class="table-container">
+
+                    <table class="history-table">
+
+                        <thead>
+
+                            <tr>
+                                <th>ID evaluación</th>
+                                <th>Fecha</th>
+                                <th>Modalidad</th>
+                                <th>Índice híbrido</th>
+                                <th>Nivel descriptivo</th>
+                                <th>Versión</th>
+                                <th>Acciones</th>
+                            </tr>
+
+                        </thead>
+
+                        <tbody id="history-table-body"></tbody>
+
+                    </table>
+
+                </div>
+
+                <p>
+                    Seleccione "Ver resultados" para consultar la información completa de una evaluación, incluyendo el resultado específico de diabetes, los subsistemas y sus contribuciones ponderadas.
+                </p>
+
+            </section>
+
+            <!-- Acciones -->
+
+            <div class="actions">
+
+                <a href="evaluacion.html" class="btn btn-primary">
+                    Nueva evaluación
+                </a>
+
+                <a href="index.html" class="btn btn-secondary">
+                    Volver al inicio
+                </a>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        Proyecto de Salud Electrónica · Ingeniería Biomédica
+    </footer>
+
+    <script src="js/api.js"></script>
+    <script src="js/historial.js"></script>
+
+</body>
+
+</html>

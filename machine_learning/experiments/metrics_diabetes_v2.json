@@ -1,0 +1,102 @@
+{
+    "Logistic_regression": {
+        "accuracy": 0.8480566067486597,
+        "precision": 0.5532390171258377,
+        "recall": 0.18586616635397124,
+        "f1": 0.2782511000842618,
+        "roc_auc": 0.8191136458016777,
+        "average_precision": 0.433809826821294,
+        "brier_score": 0.10824050275107447,
+        "confusion_matrix": [
+            [
+                41541,
+                1200
+            ],
+            [
+                6509,
+                1486
+            ]
+        ],
+        "training_time": 0.26
+    },
+    "Logistic_regression_balanced": {
+        "accuracy": 0.7329509618416903,
+        "precision": 0.34353166553977915,
+        "recall": 0.7626016260162601,
+        "f1": 0.4736821660257157,
+        "roc_auc": 0.81967037697384,
+        "average_precision": 0.4325378374125089,
+        "brier_score": 0.17737072881629198,
+        "confusion_matrix": [
+            [
+                31090,
+                11651
+            ],
+            [
+                1898,
+                6097
+            ]
+        ],
+        "training_time": 0.2
+    },
+    "Random_forest": {
+        "accuracy": 0.8514664143803217,
+        "precision": 0.6163203243791181,
+        "recall": 0.15209505941213258,
+        "f1": 0.24398073836276082,
+        "roc_auc": 0.8241057430740496,
+        "average_precision": 0.4589164097610952,
+        "brier_score": 0.10616586205852921,
+        "confusion_matrix": [
+            [
+                41984,
+                757
+            ],
+            [
+                6779,
+                1216
+            ]
+        ],
+        "training_time": 4.96
+    },
+    "Random_forest_balanced": {
+        "accuracy": 0.736183380637023,
+        "precision": 0.346875,
+        "recall": 0.7636022514071295,
+        "f1": 0.47704629810509863,
+        "roc_auc": 0.8242361765989333,
+        "average_precision": 0.45774192807229214,
+        "brier_score": 0.16881910816086879,
+        "confusion_matrix": [
+            [
+                31246,
+                11495
+            ],
+            [
+                1890,
+                6105
+            ]
+        ],
+        "training_time": 5.94
+    },
+    "Hist_gradient_boosting": {
+        "accuracy": 0.8519197414064964,
+        "precision": 0.5854609929078014,
+        "recall": 0.20650406504065041,
+        "f1": 0.3053166897827092,
+        "roc_auc": 0.8255657493052785,
+        "average_precision": 0.4606816666459725,
+        "brier_score": 0.10578238499394094,
+        "confusion_matrix": [
+            [
+                41572,
+                1169
+            ],
+            [
+                6344,
+                1651
+            ]
+        ],
+        "training_time": 2.76
+    }
+}

@@ -1,0 +1,287 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Resultados de evaluación</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <a class="brand" href="index.html">
+            <span class="brand-icon">+</span>
+            Diabetes Risk Assessment
+        </a>
+
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="evaluacion.html">Nueva evaluación</a>
+            <a href="historial.html">Historial</a>
+        </nav>
+
+    </header>
+
+    <main class="container">
+
+        <h1>Resultados de la evaluación</h1>
+
+        <p id="patient-info"></p>
+
+        <div id="no-results" class="notice" hidden>
+
+            <strong>No hay resultados disponibles</strong>
+
+            <p>Realice una nueva evaluación.</p>
+
+            <a href="evaluacion.html" class="btn btn-primary">
+                Nueva evaluación
+            </a>
+
+        </div>
+
+        <div id="results-content" hidden>
+
+            <!-- Información de la evaluación -->
+
+            <section class="information">
+
+                <h2>Información de la evaluación</h2>
+
+                <span class="tag" id="evaluation-mode"></span>
+
+                <span class="tag" id="model-version"></span>
+
+                <p id="prediction-info"></p>
+
+                <p id="prediction-date"></p>
+
+            </section>
+
+            <!-- Resultado principal de diabetes -->
+
+            <section class="information">
+
+                <h2>Resultado del modelo de diabetes</h2>
+
+                <div class="result-summary">
+
+                    <div class="score-circle" id="diabetes-circle">
+
+                        <div class="score-inner">
+
+                            <span id="diabetes-score">0</span>
+
+                            <small>de 100</small>
+
+                        </div>
+
+                    </div>
+
+                    <div class="result-description">
+
+                        <span class="tag">Modelo principal</span>
+
+                        <h2 id="diabetes-category"></h2>
+
+                        <p id="diabetes-model"></p>
+
+                        <p>
+                            Esta puntuación se obtiene a partir de las 21 variables del modelo entrenado con datos BRFSS.
+                        </p>
+
+                        <p>
+                            La categoría es relativa a los umbrales definidos para este modelo. No representa una clasificación clínica.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Resultado global -->
+
+            <section class="information">
+
+                <h2>Índice híbrido global</h2>
+
+                <div class="result-summary">
+
+                    <div class="score-circle" id="score-circle">
+
+                        <div class="score-inner">
+
+                            <span id="global-score">0</span>
+
+                            <small>de 100</small>
+
+                        </div>
+
+                    </div>
+
+                    <div class="result-description">
+
+                        <span class="tag">
+                            Índice experimental
+                        </span>
+
+                        <h2 id="global-category"></h2>
+
+                        <p id="result-description"></p>
+
+                        <p>
+                            Este índice combina las puntuaciones de los subsistemas incluidos mediante una media ponderada.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Escala global -->
+
+            <section class="information">
+
+                <h2>Escala descriptiva del índice híbrido</h2>
+
+                <div class="scale-container">
+
+                    <div class="scale-marker" id="scale-marker"></div>
+
+                    <div class="risk-scale">
+
+                        <div class="risk very-low">Muy bajo</div>
+                        <div class="risk low">Bajo</div>
+                        <div class="risk medium">Medio</div>
+                        <div class="risk high">Alto</div>
+                        <div class="risk very-high">Muy alto</div>
+
+                    </div>
+
+                </div>
+
+                <div class="scale-labels">
+
+                    <span>0</span>
+                    <span>20</span>
+                    <span>40</span>
+                    <span>60</span>
+                    <span>80</span>
+                    <span>100</span>
+
+                </div>
+
+                <p>
+                    Los intervalos de esta escala son experimentales y no constituyen umbrales clínicos.
+                </p>
+
+            </section>
+
+            <!-- Resultados individuales -->
+
+            <section>
+
+                <h2>Resultados individuales</h2>
+
+                <p>
+                    Puntuaciones y características de los subsistemas incluidos en la evaluación.
+                </p>
+
+                <div class="cards" id="individual-results"></div>
+
+                <div id="mental-notice" class="information" hidden>
+
+                    <strong>Salud mental no evaluada</strong>
+
+                    <p>
+                        Se ha realizado una evaluación básica. Los pesos se han normalizado entre salud física y estilo de vida.
+                    </p>
+
+                </div>
+
+                <div id="mental-range-notice" class="notice" hidden>
+
+                    <strong>Limitación del subsistema mental</strong>
+
+                    <p>
+                        El número de síntomas introducidos supera el máximo observado en los datos originales.
+                        La fiabilidad del resultado para este perfil no está establecida.
+                    </p>
+
+                </div>
+
+            </section>
+
+            <!-- Contribuciones -->
+
+            <section class="information">
+
+                <h2>Contribución al índice híbrido</h2>
+
+                <p>
+                    Cada puntuación individual se multiplica por el peso correspondiente.
+                </p>
+
+                <div id="contribution-results"></div>
+
+                <div class="total-contribution">
+
+                    <strong>Índice híbrido global</strong>
+
+                    <strong id="total-score"></strong>
+
+                </div>
+
+                <p class="rounding-note">
+                    Las contribuciones mostradas pueden presentar pequeñas diferencias debido al redondeo.
+                </p>
+
+            </section>
+
+            <!-- Acciones -->
+             <section class="information">
+                <p id="validation-status"></p>
+                <p id="disclaimer"></p>
+            </section>
+
+            <div class="actions">
+
+                <a href="evaluacion.html" class="btn btn-primary">
+                    Nueva evaluación
+                </a>
+
+                <a id="history-link"
+                   href="historial.html"
+                   class="btn btn-secondary">
+                    Consultar historial
+                </a>
+
+                <button id="print-btn" class="btn btn-secondary">
+                    Imprimir resultados
+                </button>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        Proyecto de Salud Electrónica · Ingeniería Biomédica
+    </footer>
+
+    <script src="js/api.js"></script>
+
+    <script src="js/resultados.js"></script>
+
+</body>
+
+</html>

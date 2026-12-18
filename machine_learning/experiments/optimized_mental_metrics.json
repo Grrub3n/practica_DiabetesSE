@@ -1,0 +1,102 @@
+{
+    "Logistic_regression": {
+        "accuracy": 0.9190064794816415,
+        "precision": 0.9411764705882353,
+        "recall": 0.9185185185185185,
+        "f1": 0.92970946579194,
+        "roc_auc": 0.9692645365572825,
+        "average_precision": 0.9591052438680401,
+        "brier_score": 0.055102808100822395,
+        "mean_probability": 0.5552939834680115,
+        "confusion_matrix": [
+            [
+                355,
+                31
+            ],
+            [
+                44,
+                496
+            ]
+        ]
+    },
+    "Logistic_regularized": {
+        "accuracy": 0.9211663066954644,
+        "precision": 0.9430740037950665,
+        "recall": 0.9203703703703704,
+        "f1": 0.9315838800374883,
+        "roc_auc": 0.9693988677796966,
+        "average_precision": 0.9589986992527835,
+        "brier_score": 0.0677883056293485,
+        "mean_probability": 0.5463370010482284,
+        "confusion_matrix": [
+            [
+                356,
+                30
+            ],
+            [
+                43,
+                497
+            ]
+        ]
+    },
+    "Random_forest": {
+        "accuracy": 0.9146868250539957,
+        "precision": 0.9324577861163227,
+        "recall": 0.9203703703703704,
+        "f1": 0.9263746505125815,
+        "roc_auc": 0.9725700441374014,
+        "average_precision": 0.976977649879415,
+        "brier_score": 0.07489822073435362,
+        "mean_probability": 0.523333851823463,
+        "confusion_matrix": [
+            [
+                350,
+                36
+            ],
+            [
+                43,
+                497
+            ]
+        ]
+    },
+    "Random_forest_regularized": {
+        "accuracy": 0.8909287257019438,
+        "precision": 0.9262135922330097,
+        "recall": 0.8833333333333333,
+        "f1": 0.9042654028436019,
+        "roc_auc": 0.9606001727115716,
+        "average_precision": 0.9641531514752584,
+        "brier_score": 0.1246892531368218,
+        "mean_probability": 0.5503362349524777,
+        "confusion_matrix": [
+            [
+                348,
+                38
+            ],
+            [
+                63,
+                477
+            ]
+        ]
+    },
+    "Hist_gradient_boosting": {
+        "accuracy": 0.9190064794816415,
+        "precision": 0.9479768786127167,
+        "recall": 0.9111111111111111,
+        "f1": 0.9291784702549575,
+        "roc_auc": 0.9786197466896949,
+        "average_precision": 0.9811449406170082,
+        "brier_score": 0.05355595134979215,
+        "mean_probability": 0.544572321867934,
+        "confusion_matrix": [
+            [
+                359,
+                27
+            ],
+            [
+                48,
+                492
+            ]
+        ]
+    }
+}

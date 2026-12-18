@@ -1,0 +1,322 @@
+{
+    "records": 8219,
+    "best_model": "Random_forest",
+    "n_features": 30,
+    "features": [
+        "irritability",
+        "low_self-esteem",
+        "feeling_of_worthless",
+        "fatigue",
+        "loss_of_interest",
+        "muscle_tension",
+        "difficulty_making_decisions",
+        "depressed_mood_most_of_the_way",
+        "significant_distress_in_daily_life",
+        "restlessness",
+        "overthinking",
+        "poor_appetite",
+        "headache",
+        "excessive_fear_of_embarrassment",
+        "sleep_disturbance",
+        "sleep_disturbances",
+        "physical_symptoms_in_social_settings",
+        "chronic_low_mood",
+        "changes_in_weight",
+        "low_energy",
+        "thoughts_of_death",
+        "avoidance_of_social_activity",
+        "stomachaches",
+        "feeling_on_edge",
+        "mind_going_blank",
+        "avoid_eating_in_public",
+        "difficulty_making_eye_contact",
+        "fear_of_being_alone",
+        "low_mood",
+        "retardation"
+    ],
+    "validation_results": [
+        {
+            "model_id": "Logistic_regression_12",
+            "model_name": "Logistic_regression",
+            "n_features": 12,
+            "accuracy": 0.8978102189781022,
+            "precision": 0.9059080962800875,
+            "recall": 0.7680890538033395,
+            "f1": 0.8313253012048193,
+            "roc_auc": 0.9046306634541929,
+            "average_precision": 0.8594434943488999,
+            "brier_score": 0.0822462497437199,
+            "confusion_matrix": [
+                [
+                    1062,
+                    43
+                ],
+                [
+                    125,
+                    414
+                ]
+            ]
+        },
+        {
+            "model_id": "Random_forest_12",
+            "model_name": "Random_forest",
+            "n_features": 12,
+            "accuracy": 0.9020681265206812,
+            "precision": 0.8552631578947368,
+            "recall": 0.8441558441558441,
+            "f1": 0.8496732026143791,
+            "roc_auc": 0.9062458549853507,
+            "average_precision": 0.8649477703356223,
+            "brier_score": 0.08067255326008659,
+            "confusion_matrix": [
+                [
+                    1028,
+                    77
+                ],
+                [
+                    84,
+                    455
+                ]
+            ]
+        },
+        {
+            "model_id": "Logistic_regression_15",
+            "model_name": "Logistic_regression",
+            "n_features": 15,
+            "accuracy": 0.9038929440389294,
+            "precision": 0.9114470842332614,
+            "recall": 0.7829313543599258,
+            "f1": 0.8423153692614771,
+            "roc_auc": 0.9150605696824184,
+            "average_precision": 0.8803353763223936,
+            "brier_score": 0.07506189690590803,
+            "confusion_matrix": [
+                [
+                    1064,
+                    41
+                ],
+                [
+                    117,
+                    422
+                ]
+            ]
+        },
+        {
+            "model_id": "Random_forest_15",
+            "model_name": "Random_forest",
+            "n_features": 15,
+            "accuracy": 0.9045012165450121,
+            "precision": 0.8537037037037037,
+            "recall": 0.8552875695732839,
+            "f1": 0.8544949026876738,
+            "roc_auc": 0.9157455989388763,
+            "average_precision": 0.875902794791168,
+            "brier_score": 0.07632464121050749,
+            "confusion_matrix": [
+                [
+                    1026,
+                    79
+                ],
+                [
+                    78,
+                    461
+                ]
+            ]
+        },
+        {
+            "model_id": "Logistic_regression_20",
+            "model_name": "Logistic_regression",
+            "n_features": 20,
+            "accuracy": 0.9136253041362531,
+            "precision": 0.9268817204301075,
+            "recall": 0.7996289424860853,
+            "f1": 0.8585657370517928,
+            "roc_auc": 0.9150740016286233,
+            "average_precision": 0.8855379881411657,
+            "brier_score": 0.07404042960328493,
+            "confusion_matrix": [
+                [
+                    1071,
+                    34
+                ],
+                [
+                    108,
+                    431
+                ]
+            ]
+        },
+        {
+            "model_id": "Random_forest_20",
+            "model_name": "Random_forest",
+            "n_features": 20,
+            "accuracy": 0.9209245742092458,
+            "precision": 0.9164969450101833,
+            "recall": 0.8348794063079777,
+            "f1": 0.8737864077669902,
+            "roc_auc": 0.9214793609751594,
+            "average_precision": 0.8903531440780887,
+            "brier_score": 0.07268798192346096,
+            "confusion_matrix": [
+                [
+                    1064,
+                    41
+                ],
+                [
+                    89,
+                    450
+                ]
+            ]
+        },
+        {
+            "model_id": "Logistic_regression_30",
+            "model_name": "Logistic_regression",
+            "n_features": 30,
+            "accuracy": 0.9391727493917275,
+            "precision": 0.9102803738317757,
+            "recall": 0.9035250463821892,
+            "f1": 0.9068901303538175,
+            "roc_auc": 0.9570958453311394,
+            "average_precision": 0.927145935986111,
+            "brier_score": 0.05128545434513397,
+            "confusion_matrix": [
+                [
+                    1057,
+                    48
+                ],
+                [
+                    52,
+                    487
+                ]
+            ]
+        },
+        {
+            "model_id": "Random_forest_30",
+            "model_name": "Random_forest",
+            "n_features": 30,
+            "accuracy": 0.944647201946472,
+            "precision": 0.9102564102564102,
+            "recall": 0.922077922077922,
+            "f1": 0.9161290322580645,
+            "roc_auc": 0.9595438175270108,
+            "average_precision": 0.934850676021644,
+            "brier_score": 0.052526448027647984,
+            "confusion_matrix": [
+                [
+                    1056,
+                    49
+                ],
+                [
+                    42,
+                    497
+                ]
+            ]
+        },
+        {
+            "model_id": "Logistic_regression_50",
+            "model_name": "Logistic_regression",
+            "n_features": 50,
+            "accuracy": 0.9708029197080292,
+            "precision": 0.9537892791127541,
+            "recall": 0.9573283858998145,
+            "f1": 0.9555555555555556,
+            "roc_auc": 0.9865092890302974,
+            "average_precision": 0.9690057097161984,
+            "brier_score": 0.024790717539610412,
+            "confusion_matrix": [
+                [
+                    1080,
+                    25
+                ],
+                [
+                    23,
+                    516
+                ]
+            ]
+        },
+        {
+            "model_id": "Random_forest_50",
+            "model_name": "Random_forest",
+            "n_features": 50,
+            "accuracy": 0.9695863746958637,
+            "precision": 0.9405405405405406,
+            "recall": 0.9684601113172542,
+            "f1": 0.9542961608775137,
+            "roc_auc": 0.9882067512319613,
+            "average_precision": 0.9746065574886409,
+            "brier_score": 0.034111131499795604,
+            "confusion_matrix": [
+                [
+                    1072,
+                    33
+                ],
+                [
+                    17,
+                    522
+                ]
+            ]
+        },
+        {
+            "model_id": "Logistic_regression_185",
+            "model_name": "Logistic_regression",
+            "n_features": 185,
+            "accuracy": 0.9860097323600974,
+            "precision": 0.9760147601476015,
+            "recall": 0.9814471243042672,
+            "f1": 0.9787234042553191,
+            "roc_auc": 0.9914153073816939,
+            "average_precision": 0.9784852428593083,
+            "brier_score": 0.012255865520707877,
+            "confusion_matrix": [
+                [
+                    1092,
+                    13
+                ],
+                [
+                    10,
+                    529
+                ]
+            ]
+        },
+        {
+            "model_id": "Random_forest_185",
+            "model_name": "Random_forest",
+            "n_features": 185,
+            "accuracy": 0.9781021897810219,
+            "precision": 0.9515260323159784,
+            "recall": 0.9833024118738405,
+            "f1": 0.9671532846715328,
+            "roc_auc": 0.9898891024941445,
+            "average_precision": 0.9791772067260734,
+            "brier_score": 0.03665610488234652,
+            "confusion_matrix": [
+                [
+                    1078,
+                    27
+                ],
+                [
+                    9,
+                    530
+                ]
+            ]
+        }
+    ],
+    "test_metrics": {
+        "accuracy": 0.940389294403893,
+        "precision": 0.9032846715328468,
+        "recall": 0.9166666666666666,
+        "f1": 0.9099264705882353,
+        "roc_auc": 0.9599218330649489,
+        "average_precision": 0.9424237855578603,
+        "brier_score": 0.05761584146121027,
+        "confusion_matrix": [
+            [
+                1051,
+                53
+            ],
+            [
+                45,
+                495
+            ]
+        ]
+    }
+}

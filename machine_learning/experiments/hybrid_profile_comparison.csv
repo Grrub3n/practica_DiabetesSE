@@ -1,0 +1,12 @@
+profile,diabetes,lifestyle,mental,V1_actual,V2_prioridad_diabetes,V3_prioridad_alta,V4_solo_diabetes
+Favorable,0.48,12.78,0.4,2.932,2.3209999999999997,1.3386,0.48
+Intermedio,15.68,30.97,19.81,19.151,18.18,16.8742,15.68
+Desfavorable,64.52,64.72,60.08,64.116,64.328,64.4008,64.52
+Diabetes_alta_buenos_habitos,70.0,10.0,5.0,51.5,57.75,63.85,70.0
+Diabetes_baja_malos_habitos,5.0,85.0,10.0,21.5,17.25,10.75,5.0
+Diabetes_baja_sintomas_mentales,5.0,15.0,50.0,11.5,8.75,7.05,5.0
+Diabetes_alta_malos_habitos,80.0,85.0,20.0,75.0,77.75,78.55,80.0
+Diabetes_media_buenos_habitos,25.0,10.0,5.0,20.0,21.75,23.35,25.0
+Diabetes_media_malos_habitos,25.0,85.0,50.0,39.5,35.25,29.95,25.0
+Todos_favorables,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Todos_desfavorables,100.0,100.0,100.0,100.0,100.0,100.0,100.0

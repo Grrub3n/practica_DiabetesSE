@@ -1,0 +1,12 @@
+profile,diabetes_category,V1_actual,V2_prioridad_diabetes,V3_prioridad_alta,V4_solo_diabetes
+Favorable,Muy bajo,Muy bajo,Muy bajo,Muy bajo,Muy bajo
+Intermedio,Alto,Muy bajo,Muy bajo,Muy bajo,Muy bajo
+Desfavorable,Muy alto,Alto,Alto,Alto,Alto
+Diabetes_alta_buenos_habitos,Muy alto,Medio,Medio,Alto,Alto
+Diabetes_baja_malos_habitos,Bajo,Bajo,Muy bajo,Muy bajo,Muy bajo
+Diabetes_baja_sintomas_mentales,Bajo,Muy bajo,Muy bajo,Muy bajo,Muy bajo
+Diabetes_alta_malos_habitos,Muy alto,Alto,Alto,Alto,Alto
+Diabetes_media_buenos_habitos,Alto,Muy bajo,Bajo,Bajo,Bajo
+Diabetes_media_malos_habitos,Alto,Bajo,Bajo,Bajo,Bajo
+Todos_favorables,Muy bajo,Muy bajo,Muy bajo,Muy bajo,Muy bajo
+Todos_desfavorables,Muy alto,Muy alto,Muy alto,Muy alto,Muy alto

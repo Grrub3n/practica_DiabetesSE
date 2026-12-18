@@ -1,0 +1,244 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nueva evaluación</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <a class="brand" href="index.html">
+            <span class="brand-icon">+</span>
+            Diabetes Risk Assessment
+        </a>
+
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="evaluacion.html" class="active">Nueva evaluación</a>
+            <a href="historial.html">Historial</a>
+        </nav>
+
+    </header>
+
+    <main class="container">
+
+        <span class="tag">Sistema híbrido</span>
+
+        <h1>Nueva evaluación</h1>
+
+        <p>
+            Complete los apartados de salud física y estilo de vida para obtener el índice híbrido.
+            La evaluación de salud mental es opcional.
+        </p>
+
+        <div class="steps">
+
+            <div class="step active">
+                <span>1</span>
+                Salud física
+            </div>
+
+            <div class="step">
+                <span>2</span>
+                Estilo de vida
+            </div>
+
+            <div class="step">
+                <span>3</span>
+                Salud mental (opcional)
+            </div>
+
+        </div>
+
+        <div class="progress-track">
+            <div id="progress-bar"></div>
+        </div>
+
+        <form id="evaluation-form" class="form-card">
+
+            <div class="form-group">
+
+                <label for="patient-code">
+                    Código del paciente
+                </label>
+
+                <input
+                    type="text"
+                    id="patient-code"
+                    placeholder="PAC-001"
+                    maxlength="50"
+                    required
+                >
+
+                <p>
+                    Si desea consultar la evolución de un mismo paciente, reutilice su código en futuras evaluaciones.
+                </p>
+
+            </div>
+
+            <section class="form-step" id="step-1">
+
+                <h2>1. Salud física y diabetes</h2>
+
+                <p>
+                    Información demográfica, antecedentes médicos y estado general de salud.
+                </p>
+
+                <p>
+                    Este apartado contiene 21 variables utilizadas por el modelo principal de diabetes, basado en HistGradientBoosting.
+                </p>
+
+                <div id="diabetes-fields" class="form-grid"></div>
+
+            </section>
+
+            <section class="form-step" id="step-2" hidden>
+
+                <h2>2. Estilo de vida</h2>
+
+                <p>
+                    Información sobre duración y calidad del sueño, actividad física, estrés y pasos diarios.
+                </p>
+
+                <p>
+                    Este apartado contiene 5 variables que permiten calcular una puntuación de hábitos de vida e identificar perfiles mediante K-Means.
+                </p>
+
+                <div id="lifestyle-fields" class="form-grid"></div>
+
+            </section>
+
+            <section class="form-step" id="step-3" hidden>
+
+                <h2>3. Evaluación de salud mental (opcional)</h2>
+
+                <p>
+                    Este apartado permite incorporar información adicional sobre síntomas asociados a ansiedad y depresión. Su realización es voluntaria.
+                </p>
+
+                <p>
+                    Seleccione la modalidad de evaluación que desea realizar.
+                </p>
+
+                <div class="mental-choice">
+
+                    <label class="choice-option">
+
+                        <input
+                            type="radio"
+                            name="mental-mode"
+                            value="basic"
+                            checked
+                        >
+
+                        <div>
+                            <strong>Evaluación básica</strong>
+
+                            <p>
+                                Calcular el índice utilizando únicamente la salud física y el estilo de vida.
+                            </p>
+
+                            <p>
+                                <strong>26 variables</strong>
+                            </p>
+
+                            <p>
+                                Salud física: 84,21%<br>
+                                Estilo de vida: 15,79%
+                            </p>
+
+                        </div>
+
+                    </label>
+
+                    <label class="choice-option">
+
+                        <input
+                            type="radio"
+                            name="mental-mode"
+                            value="complete"
+                        >
+
+                        <div>
+                            <strong>Evaluación completa</strong>
+
+                            <p>
+                                Incluir las 30 preguntas adicionales sobre salud mental.
+                            </p>
+
+                            <p>
+                                <strong>56 variables</strong>
+                            </p>
+
+                            <p>
+                                Salud física: 80%<br>
+                                Estilo de vida: 15%<br>
+                                Salud mental: 5%
+                            </p>
+
+                        </div>
+
+                    </label>
+
+                </div>
+
+                <div id="mental-fields" class="form-grid" hidden></div>
+
+            </section>
+
+            <div id="form-message" role="status"></div>
+
+            <div class="form-actions">
+
+                <button
+                    type="button"
+                    id="previous-btn"
+                    class="btn btn-secondary"
+                    hidden
+                >
+                    Anterior
+                </button>
+
+                <button
+                    type="button"
+                    id="next-btn"
+                    class="btn btn-primary"
+                >
+                    Siguiente
+                </button>
+
+                <button
+                    type="submit"
+                    id="submit-btn"
+                    class="btn btn-primary"
+                    hidden
+                >
+                    Calcular índice híbrido
+                </button>
+
+            </div>
+
+        </form>
+
+        
+
+    </main>
+
+    <footer>
+        Proyecto de Salud Electrónica · Ingeniería Biomédica
+    </footer>
+
+    <script src="js/api.js"></script>
+    <script src="js/evaluacion.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,45 @@
+profile,version,basic_score,complete_score,difference,basic_category,complete_category
+Favorable,V1_actual,3.213333333333334,2.932,-0.2813333333333339,Muy bajo,Muy bajo
+Favorable,V2_prioridad_diabetes,2.4221052631578948,2.3209999999999997,-0.10110526315789503,Muy bajo,Muy bajo
+Favorable,V3_prioridad_alta,1.3676288659793816,1.3386,-0.02902886597938159,Muy bajo,Muy bajo
+Favorable,V4_solo_diabetes,0.48,0.48,0.0,Muy bajo,Muy bajo
+Intermedio,V1_actual,19.07777777777778,19.151,0.07322222222222052,Muy bajo,Muy bajo
+Intermedio,V2_prioridad_diabetes,18.094210526315788,18.18,0.08578947368421197,Muy bajo,Muy bajo
+Intermedio,V3_prioridad_alta,16.78340206185567,16.8742,0.0907979381443269,Muy bajo,Muy bajo
+Intermedio,V4_solo_diabetes,15.68,15.68,0.0,Muy bajo,Muy bajo
+Desfavorable,V1_actual,64.56444444444445,64.116,-0.44844444444444775,Alto,Alto
+Desfavorable,V2_prioridad_diabetes,64.55157894736841,64.328,-0.22357894736840933,Alto,Alto
+Desfavorable,V3_prioridad_alta,64.53443298969073,64.4008,-0.13363298969072446,Alto,Alto
+Desfavorable,V4_solo_diabetes,64.52,64.52,0.0,Alto,Alto
+Diabetes_alta_buenos_habitos,V1_actual,56.666666666666664,51.5,-5.166666666666664,Medio,Medio
+Diabetes_alta_buenos_habitos,V2_prioridad_diabetes,60.526315789473685,57.75,-2.776315789473685,Alto,Medio
+Diabetes_alta_buenos_habitos,V3_prioridad_alta,65.6701030927835,63.85,-1.820103092783505,Alto,Alto
+Diabetes_alta_buenos_habitos,V4_solo_diabetes,70.0,70.0,0.0,Alto,Alto
+Diabetes_baja_malos_habitos,V1_actual,22.777777777777782,21.5,-1.2777777777777821,Bajo,Bajo
+Diabetes_baja_malos_habitos,V2_prioridad_diabetes,17.63157894736842,17.25,-0.38157894736842124,Muy bajo,Muy bajo
+Diabetes_baja_malos_habitos,V3_prioridad_alta,10.77319587628866,10.75,-0.0231958762886606,Muy bajo,Muy bajo
+Diabetes_baja_malos_habitos,V4_solo_diabetes,5.0,5.0,0.0,Muy bajo,Muy bajo
+Diabetes_baja_sintomas_mentales,V1_actual,7.222222222222223,11.5,4.277777777777777,Muy bajo,Muy bajo
+Diabetes_baja_sintomas_mentales,V2_prioridad_diabetes,6.578947368421052,8.75,2.171052631578948,Muy bajo,Muy bajo
+Diabetes_baja_sintomas_mentales,V3_prioridad_alta,5.7216494845360835,7.05,1.3283505154639164,Muy bajo,Muy bajo
+Diabetes_baja_sintomas_mentales,V4_solo_diabetes,5.0,5.0,0.0,Muy bajo,Muy bajo
+Diabetes_alta_malos_habitos,V1_actual,81.11111111111111,75.0,-6.111111111111114,Muy alto,Alto
+Diabetes_alta_malos_habitos,V2_prioridad_diabetes,80.78947368421052,77.75,-3.0394736842105203,Muy alto,Alto
+Diabetes_alta_malos_habitos,V3_prioridad_alta,80.36082474226805,78.55,-1.8108247422680535,Muy alto,Alto
+Diabetes_alta_malos_habitos,V4_solo_diabetes,80.0,80.0,0.0,Alto,Alto
+Diabetes_media_buenos_habitos,V1_actual,21.666666666666668,20.0,-1.6666666666666679,Bajo,Muy bajo
+Diabetes_media_buenos_habitos,V2_prioridad_diabetes,22.631578947368418,21.75,-0.8815789473684177,Bajo,Bajo
+Diabetes_media_buenos_habitos,V3_prioridad_alta,23.917525773195877,23.35,-0.5675257731958752,Bajo,Bajo
+Diabetes_media_buenos_habitos,V4_solo_diabetes,25.0,25.0,0.0,Bajo,Bajo
+Diabetes_media_malos_habitos,V1_actual,38.33333333333334,39.5,1.1666666666666572,Bajo,Bajo
+Diabetes_media_malos_habitos,V2_prioridad_diabetes,34.473684210526315,35.25,0.776315789473685,Bajo,Bajo
+Diabetes_media_malos_habitos,V3_prioridad_alta,29.329896907216494,29.95,0.6201030927835056,Bajo,Bajo
+Diabetes_media_malos_habitos,V4_solo_diabetes,25.0,25.0,0.0,Bajo,Bajo
+Todos_favorables,V1_actual,0.0,0.0,0.0,Muy bajo,Muy bajo
+Todos_favorables,V2_prioridad_diabetes,0.0,0.0,0.0,Muy bajo,Muy bajo
+Todos_favorables,V3_prioridad_alta,0.0,0.0,0.0,Muy bajo,Muy bajo
+Todos_favorables,V4_solo_diabetes,0.0,0.0,0.0,Muy bajo,Muy bajo
+Todos_desfavorables,V1_actual,100.00000000000001,100.0,-1.4210854715202004e-14,Muy alto,Muy alto
+Todos_desfavorables,V2_prioridad_diabetes,99.99999999999999,100.0,1.4210854715202004e-14,Muy alto,Muy alto
+Todos_desfavorables,V3_prioridad_alta,100.0,100.0,0.0,Muy alto,Muy alto
+Todos_desfavorables,V4_solo_diabetes,100.0,100.0,0.0,Muy alto,Muy alto

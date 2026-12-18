@@ -1,0 +1,69 @@
+{
+    "model": "Hist_gradient_boosting",
+    "complete_test": {
+        "records": 4517,
+        "prevalence": 0.11932698693823333,
+        "mean_probability": 0.09177069606292337,
+        "accuracy": 0.9632499446535311,
+        "precision": 0.9745547073791349,
+        "recall": 0.7105751391465677,
+        "f1": 0.8218884120171673,
+        "roc_auc": 0.8803085336698782,
+        "average_precision": 0.7796536507093135,
+        "brier_score": 0.03426914532358967,
+        "confusion_matrix": [
+            [
+                3968,
+                10
+            ],
+            [
+                156,
+                383
+            ]
+        ]
+    },
+    "no_symptoms": {
+        "records": 4095,
+        "prevalence": 0.03125763125763126,
+        "mean_probability": 0.013202192594072452,
+        "accuracy": 0.9687423687423687,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "roc_auc": 0.5,
+        "average_precision": 0.03125763125763126,
+        "brier_score": 0.030606590611126753,
+        "confusion_matrix": [
+            [
+                3967,
+                0
+            ],
+            [
+                128,
+                0
+            ]
+        ]
+    },
+    "with_symptoms": {
+        "records": 422,
+        "prevalence": 0.9739336492890995,
+        "mean_probability": 0.854183069771323,
+        "accuracy": 0.909952606635071,
+        "precision": 0.9745547073791349,
+        "recall": 0.9318734793187348,
+        "f1": 0.9527363184079602,
+        "roc_auc": 0.7037159920371598,
+        "average_precision": 0.9853028306672169,
+        "brier_score": 0.06980981249784479,
+        "confusion_matrix": [
+            [
+                1,
+                10
+            ],
+            [
+                28,
+                383
+            ]
+        ]
+    }
+}
